@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Стиль для операционных кнопок -->
+    <style name="CalculatorButtonOperation">
+        <item name="android:background">@drawable/button_operation_background</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <!-- Стиль для кнопки очистки -->
+    <style name="CalculatorButtonClean">
+        <item name="android:background">@drawable/button_clean_background</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Стиль для кнопки степени -->
+    <style name="CalculatorButtonPower">
+        <item name="android:background">@drawable/button_power_background</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Стиль для разработчика -->
+    <style name="CalculatorButtonProgram">
+        <item name="android:background">@drawable/button_program_background</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Стиль для поля ввода -->
+    <style name="CalculatorInput">
+        <item name="android:background">@drawable/input_background</item>
+        <item name="android:textColor">#333333</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:inputType">numberSigned|numberDecimal</item>
+    </style>
+
+    <!-- Стиль для текста операции -->
+    <style name="CalculatorOperationText">
+        <item name="android:textColor">#666666</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+</resources>
